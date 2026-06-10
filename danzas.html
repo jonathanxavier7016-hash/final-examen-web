@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Danzas</title>
+
+<style>
+    .menu{
+    background-color: white;
+    border: 2px solid black;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.menu a{
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: blue;
+}
+
+body{
+    background-color: yellow;
+    font-family: Arial, sans-serif;
+}
+
+img{
+    width:250px;
+    height:250px;
+    border:3px solid black;
+    margin:10px;
+}
+
+button{
+    padding:10px;
+}
+
+</style>
+
+<script>
+
+function mostrarMensaje(){
+
+let nombre =
+document.getElementById("nombre").value;
+
+document.getElementById("mensaje").innerHTML =
+"Hola " + nombre + ", GRACIAS POR VER MI PAGINA";
+
+}
+
+</script>
+
+</head>
+<body>
+
+<div class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="bienvenida.html">Bienvenida</a>
+    <a href="historia.html">Historia</a>
+    <a href="personajes.html">Personajes</a>
+    <a href="platos.html">Platos Típicos</a>
+    <a href="danzas.html">Danzas</a>
+</div>
+
+<h1>Danzas de La Paz</h1>
+
+<p>
+Las danzas representan la riqueza cultural del departamento de La paz como pueden ser
+MORENADA              
+DIABLADA
+</p>
+
+<img src="https://th.bing.com/th/id/OIP.zPjZ48wND26LqY6OK8kmYQHaEK?w=326&h=183&c=7&r=0&o=7&pid=1.7&rm=3">
+<img src="https://th.bing.com/th/id/OIP.z_dbEMWBEsdlXmfBV2BcUQHaE8?w=230&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+
+<h2>Formulario</h2>
+
+Nombre:
+
+<input type="text" id="nombre">
+
+<button onclick="mostrarMensaje()">
+Enviar
+</button>
+
+<p id="mensaje"></p>
+
+</body>
+</html>
